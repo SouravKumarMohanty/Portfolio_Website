@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sourav Kumar Mohanty | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!-- Hero Section -->
+<section id="hero" class="section active">
+  <div class="hero-content">
+    <!-- Add your photo here -->
+    <img src="images/clgpp.jpg" alt="Sourav Kumar Mohanty" class="hero-photo">
+
+    <h1>Hello, I'm <span>Sourav Kumar Mohanty</span></h1>
+    <p>Aspiring Software Developer | Java | Web Development | SQL</p>
+    <button class="btn" onclick="showMenu()">Explore</button>
+  </div>
+</section>
+
+
+  <!-- Section Menu -->
+ <!-- Section Menu -->
+<section id="menu" class="section hidden">
+  <h2>Select a Section</h2>
+  <div class="menu-grid">
+    <button onclick="openSection('about')"><i class="fas fa-user"></i> About</button>
+    <button onclick="openSection('skills')"><i class="fas fa-code"></i> Skills</button>
+    <button onclick="openSection('projects')"><i class="fas fa-laptop-code"></i> Projects</button>
+    <button onclick="openSection('experience')"><i class="fas fa-briefcase"></i> Experience</button>
+    <button onclick="openSection('education')"><i class="fas fa-graduation-cap"></i> Education</button>
+    <button onclick="openSection('certifications')"><i class="fas fa-certificate"></i> Certifications</button>
+    <button onclick="openSection('achievements')"><i class="fas fa-trophy"></i> Achievements</button>
+    <button onclick="openSection('contact')"><i class="fas fa-envelope"></i> Contact</button>
+  </div>
+  <button class="back-btn" onclick="goHome()">⬅ Back Home</button>
+</section>
+
+
+ <!-- About -->
+<section id="about" class="section hidden">
+  <h2>About Me</h2>
+  <div class="about-container">
+    <!-- Photo -->
+    <img src="images/about_photo.jpg" alt="Sourav Kumar Mohanty" class="about-photo">
+
+    <!-- Text -->
+    <div class="about-text">
+      <p>
+        I am a B.Tech CSE student at C.V. Raman Global University (2026).  
+        Strong in Java, C, HTML, CSS, JavaScript, SQL, Git & GitHub.  
+        Built projects like Snake Game and Portfolio Website.  
+        Passionate about problem-solving and scalable solutions.
+      </p>
+    </div>
+  </div>
+  <button class="back-btn" onclick="showMenu()">⬅ Back to Menu</button>
+</section>
+
+<!-- Skills -->
+<!-- Skills -->
+<section id="skills" class="section hidden">
+  <h2>Skills</h2>
+  <div class="skills-list">
+    <div class="skill-item"><i class="fab fa-java"></i> <span>Java (OOP)</span></div>
+    <div class="skill-item"><i class="fas fa-c"></i> <span>C</span></div>
+    <div class="skill-item"><i class="fab fa-html5"></i> <span>HTML</span></div>
+    <div class="skill-item"><i class="fab fa-css3-alt"></i> <span>CSS</span></div>
+    <div class="skill-item"><i class="fab fa-js"></i> <span>JavaScript</span></div>
+    <div class="skill-item"><i class="fas fa-database"></i> <span>SQL</span></div>
+    <div class="skill-item"><i class="fab fa-git-alt"></i> <span>Git</span></div>
+    <div class="skill-item"><i class="fab fa-github"></i> <span>GitHub</span></div>
+  </div>
+  <button class="back-btn" onclick="showMenu()">⬅ Back to Menu</button>
+</section>
+
+
+
+<!-- Projects -->
+<section id="projects" class="section hidden">
+  <h2>Projects</h2>
+
+  <div class="projects-grid">
+    <!-- First Row (3 Projects) -->
+    <div class="project-card">
+      <img src="images/snake.jpg" alt="Snake Game" class="project-logo">
+      <div>
+        <h3>Snake Game</h3>
+        <p>Java Swing & AWT game with collision detection, scoring, and controls.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/portfolio.jpg" alt="Portfolio Website" class="project-logo">
+      <div>
+        <h3>Portfolio Website</h3>
+        <p>Responsive portfolio built with HTML, CSS, JS. Smooth animations & layout.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/netflix2.jpg" alt="Netflix Clone" class="project-logo">
+      <div>
+        <h3>Netflix Clone</h3>
+        <p>Built using HTML, CSS, and JavaScript to replicate Netflix’s UI. Includes responsive design and video previews.</p>
+      </div>
+    </div>
+
+    <!-- Second Row (3 Projects) -->
+    <div class="project-card">
+      <img src="images/todolist.jpg" alt="To-Do List" class="project-logo">
+      <div>
+        <h3>To-Do List</h3>
+        <p>A simple yet effective task manager app using JavaScript. Features task add, delete, and completion toggle.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/Spotify.jpg" alt="Spotify Song Clone" class="project-logo">
+      <div>
+        <h3>Spotify Song Clone</h3>
+        <p>Music player app clone with HTML, CSS, and JS. Includes play, pause, next/prev, and progress bar features.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="images/expense.jpg" alt="Expense Splitter" class="project-logo">
+      <div>
+        <h3>Expense Navigator</h3>
+        <p>A web app to split group expenses fairly using Java. Allows users to add expenses, assign members, and calculate balances.</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-btn" onclick="showMenu()">⬅ Back to Menu</button>
+</section>
+
+
+
+  <!-- Experience -->
+  <section id="experience" class="section hidden">
+    <h2>Experience</h2>
+    <h3>CODEXINTERN – Basic Web Development (2024)</h3>
+    <ul>
+      <li>Created secure login form with HTML, CSS, JS validation.</li>
+      <li>Built a Spotify Song Clone in HTML, CSS, JS.</li>
+    </ul>
+    <button class="back-btn" onclick="showMenu()">⬅ Back to Menu</button>
+  </section>
+
+<!-- Education -->
+<section id="education" class="section hidden">
+  <h2>Education</h2>
+
+  <div class="education-item">
+    <div class="edu-photo-container">
+      <img src="images/cvr.jpg" alt="CV Raman Global University" class="edu-photo">
+    </div>
+    <p><strong>B.Tech CSE</strong>, CV Raman Global University, Odisha (2026)</p>
+  </div>
+
+  <div class="education-item">
+    <div class="edu-photo-container">
+      <img src="images/sjc.jpg" alt="Shakti Higher Secondary School" class="edu-photo">
+    </div>
+    <p><strong>12th Board</strong>, Shakti Higher Secondary School, Cuttack (2022)</p>
+  </div>
+
+  <button class="back-btn" onclick="showMenu()">⬅ Back to Menu</button>
+</section>
+
+
+
+  <!-- Certifications -->
+  <section id="certifications" class="section hidden">
+    <h2>Certifications</h2>
+    <ul>
+      <li>Web Development for Beginners – Simplilearn (2025)</li>
+      <li>Technology Job Simulation – Deloitte (Forage) (2025)</li>
+      <li>Software Engineer Intern – HackerRank (2024)</li>
+    </ul>
+    <button class="back-btn" onclick="showMenu()">⬅ Back to Menu</button>
+  </section>
+
+<!-- Achievements -->
+<section id="achievements" class="section hidden">
+  <h2>Achievements</h2>
+
+  <!-- First Photo Above Text -->
+  <div class="achievement-top-photo">
+    <img src="images/leetcode.png" alt="Achievement 1">
+  </div>
+
+  <!-- Text with Photo 2 (Left) and Photo 3 (Right) -->
+  <div class="achievement-text-photos">
+    <img src="images/leetcode2.jpg" alt="Achievement 2" class="left-photo">
+    <p>✔ Solved 250+ problems on LeetCode, strengthening DSA skills.</p>
+    <img src="images/leetcode(100days).png" alt="Achievement 3" class="right-photo">
+  </div>
+
+  <button class="back-btn" onclick="showMenu()">⬅ Back to Menu</button>
+</section>
+
+
+
+<!-- Contact -->
+<section id="contact" class="section hidden">
+  <h2>Contact</h2>
+
+  <!-- Email -->
+  <div class="contact-item">
+    <img src="images/gmaillogo.png" alt="Email" class="contact-logo">
+    <p><a href="mailto:mohantysourav201@gmail.com">mohantysourav201@gmail.com</a></p>
+  </div>
+
+  <!-- Phone -->
+  <div class="contact-item">
+    <img src="images/phonelogo.png" alt="Phone" class="contact-logo">
+    <p><a href="tel:+919938947953">+91 9938947953</a></p>
+  </div>
+
+  <!-- Social Links -->
+  <div class="contact-social">
+    <a href="https://www.linkedin.com/in/sourav-kumar-mohanty-6855a1314/" target="_blank">
+      <img src="images/link2logo.jpg" alt="LinkedIn" class="social-logo">
+    </a>
+    <a href="https://github.com/SouravKumarMohanty" target="_blank">
+      <img src="images/githulogo.png" alt="GitHub" class="social-logo">
+    </a>
+    <a href="https://leetcode.com/u/SOURAV_KUMAR_MOHANTY/" target="_blank">
+      <img src="images/leetlogo.png" alt="LeetCode" class="social-logo">
+    </a>
+  </div>
+
+  <button class="back-btn" onclick="showMenu()">⬅ Back to Menu</button>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Sourav Kumar Mohanty | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
